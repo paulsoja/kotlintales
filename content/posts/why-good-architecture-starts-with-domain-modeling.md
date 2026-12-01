@@ -3,6 +3,6 @@ title = "Why Good Architecture Starts with Domain Modeling"
 tags = []
 
 [build]
-list = "local"
+list = "never"
 render = "never"
 +++

@@ -3,6 +3,6 @@ title = "Error Handling in Kotlin: Explicit Contracts over Hidden Exceptions"
 tags = []
 
 [build]
-list = "local"
+list = "never"
 render = "never"
 +++

@@ -3,6 +3,6 @@ title = "Почему хорошая архитектура начинается
 tags = []
 
 [build]
-list = "local"
+list = "never"
 render = "never"
 +++

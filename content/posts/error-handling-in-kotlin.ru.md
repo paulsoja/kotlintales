@@ -3,6 +3,6 @@ title = "Обработка ошибок в Kotlin: явные контракт�
 tags = []
 
 [build]
-list = "local"
+list = "never"
 render = "never"
 +++
