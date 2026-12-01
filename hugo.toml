@@ -13,6 +13,7 @@ term = ["HTML"]
 [taxonomies]
 tag = "tags"
 category = "categories"
+series = "series"
 
 [params]
 defaultTheme = "auto"
@@ -39,6 +40,13 @@ name = "About"
 pageRef = "/about"
 weight = 2
 
+
+[[languages.en.menus.main]]
+identifier = "series"
+name = "Series"
+pageRef = "/series"
+weight = 3
+
 [languages.ru]
 locale = "ru"
 label = "Русский"
@@ -58,3 +66,9 @@ identifier = "about"
 name = "О блоге"
 pageRef = "/about"
 weight = 2
+
+[[languages.ru.menus.main]]
+identifier = "series"
+name = "Циклы статей"
+pageRef = "/series"
+weight = 3
