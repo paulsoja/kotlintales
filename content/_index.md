@@ -1,4 +1,3 @@
 ---
-title: "Redirect"
-layout: "redirect"
+title: "Kotlin Tales"
 ---

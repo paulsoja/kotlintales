@@ -1,0 +1,59 @@
+{{ $articles := . }}
+{{ if .IsHome }}
+    {{ $articles = site.GetPage "/posts" }}
+{{ end }}
+<header class="page-header">
+    <h1>{{ $articles.Title }}</h1>
+</header>
+
+{{ with $articles.Content }}
+<div class="post-content">{{ . }}</div>
+{{ end }}
+
+{{ $paginator := .Paginate $articles.RegularPages.ByPublishDate.Reverse }}
+{{ range $paginator.Pages }}
+{{ $url := .RelPermalink }}
+<article class="article-list-entry{{ if not $url }} article-list-entry-upcoming{{ end }}">
+    <h2>{{ if $url }}<a href="{{ $url }}">{{ .Title }}</a>{{ else }}{{ .Title }}{{ end }}</h2>
+    <div class="article-list-meta">
+        {{ if $url }}
+        {{ $date := .PublishDate }}
+        {{ if $date.IsZero }}{{ $date = .Date }}{{ end }}
+        {{ if not $date.IsZero }}
+        <time datetime="{{ $date.Format "2006-01-02" }}">{{ $date | time.Format ":date_medium" }}</time>
+        <span aria-hidden="true">·</span>
+        {{ end }}
+        {{ $minutes := .ReadingTime }}
+        {{ if lt $minutes 1 }}{{ $minutes = 1 }}{{ end }}
+        <span>{{ i18n "read_time" $minutes }}</span>
+        {{ else }}
+        <span>{{ i18n "article_coming_soon" }}</span>
+        {{ end }}
+    </div>
+    {{ $tagLabels := .Params.tags }}
+    {{ $seriesPart := .Params.seriesPart }}
+    {{ with .GetTerms "tags" }}
+    <ul class="article-list-tags">
+        {{ range $index, $term := . }}
+        <li>
+            {{ if and $seriesPart (eq $index 0) }}<span>{{ i18n "article_series_part" (dict "Number" $seriesPart) }}</span>{{ end }}
+            <a href="{{ $term.RelPermalink }}">{{ index $tagLabels $index }}</a>
+        </li>
+        {{ end }}
+    </ul>
+    {{ end }}
+</article>
+{{ end }}
+
+{{ if gt $paginator.TotalPages 1 }}
+<footer class="page-footer">
+    <nav class="pagination">
+        {{ with $paginator.Prev }}
+        <a class="prev" href="{{ .URL }}">« {{ i18n "prev_page" }}</a>
+        {{ end }}
+        {{ with $paginator.Next }}
+        <a class="next" href="{{ .URL }}">{{ i18n "next_page" }} »</a>
+        {{ end }}
+    </nav>
+</footer>
+{{ end }}
