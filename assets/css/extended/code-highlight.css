@@ -1,0 +1,171 @@
+.post-content {
+    --code-block-bg: #f7f7f7;
+    --code-block-color: #1f2328;
+}
+
+:root[data-theme="dark"] .post-content {
+    --code-block-bg: #0d1117;
+    --code-block-color: #e6edf3;
+}
+
+.post-content pre code {
+    color: var(--code-block-color);
+}
+
+/* Generated using: hugo gen chromastyles --style github */
+
+/* Background */ :where(:root:not([data-theme="dark"]) .post-content) .bg { background-color:#f7f7f7; }
+/* PreWrapper */ :where(:root:not([data-theme="dark"]) .post-content) .chroma { background-color:#f7f7f7;-webkit-text-size-adjust:none; }
+/* Error */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .err { color:#f6f8fa;background-color:#82071e }
+/* LineLink */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
+/* LineTableTD */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
+/* LineTable */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
+/* LineHighlight */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .hl { background-color:#dedede }
+/* LineNumbersTable */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;color:#7f7f7f }
+/* LineNumbers */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f }
+/* Line */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .line { display:flex; }
+/* Keyword */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .k { color:#cf222e }
+/* KeywordConstant */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kc { color:#cf222e }
+/* KeywordDeclaration */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kd { color:#cf222e }
+/* KeywordNamespace */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kn { color:#cf222e }
+/* KeywordPseudo */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kp { color:#cf222e }
+/* KeywordReserved */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kr { color:#cf222e }
+/* KeywordType */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .kt { color:#cf222e }
+/* NameAttribute */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .na { color:#1f2328 }
+/* NameClass */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nc { color:#1f2328 }
+/* NameConstant */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .no { color:#0550ae }
+/* NameDecorator */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nd { color:#0550ae }
+/* NameEntity */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ni { color:#6639ba }
+/* NameLabel */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nl { color:#900;font-weight:bold }
+/* NameNamespace */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nn { color:#24292e }
+/* NameOther */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nx { color:#1f2328 }
+/* NameTag */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nt { color:#0550ae }
+/* NameBuiltin */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nb { color:#6639ba }
+/* NameBuiltinPseudo */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .bp { color:#6a737d }
+/* NameVariable */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nv { color:#953800 }
+/* NameVariableClass */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .vc { color:#953800 }
+/* NameVariableGlobal */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .vg { color:#953800 }
+/* NameVariableInstance */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .vi { color:#953800 }
+/* NameVariableMagic */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .vm { color:#953800 }
+/* NameFunction */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .nf { color:#6639ba }
+/* NameFunctionMagic */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .fm { color:#6639ba }
+/* LiteralString */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .s { color:#0a3069 }
+/* LiteralStringAffix */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sa { color:#0a3069 }
+/* LiteralStringBacktick */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sb { color:#0a3069 }
+/* LiteralStringChar */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sc { color:#0a3069 }
+/* LiteralStringDelimiter */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .dl { color:#0a3069 }
+/* LiteralStringDoc */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sd { color:#0a3069 }
+/* LiteralStringDouble */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .s2 { color:#0a3069 }
+/* LiteralStringEscape */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .se { color:#0a3069 }
+/* LiteralStringHeredoc */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sh { color:#0a3069 }
+/* LiteralStringInterpol */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .si { color:#0a3069 }
+/* LiteralStringOther */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sx { color:#0a3069 }
+/* LiteralStringRegex */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .sr { color:#0a3069 }
+/* LiteralStringSingle */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .s1 { color:#0a3069 }
+/* LiteralStringSymbol */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ss { color:#032f62 }
+/* LiteralNumber */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .m { color:#0550ae }
+/* LiteralNumberBin */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .mb { color:#0550ae }
+/* LiteralNumberFloat */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .mf { color:#0550ae }
+/* LiteralNumberHex */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .mh { color:#0550ae }
+/* LiteralNumberInteger */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .mi { color:#0550ae }
+/* LiteralNumberIntegerLong */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .il { color:#0550ae }
+/* LiteralNumberOct */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .mo { color:#0550ae }
+/* Operator */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .o { color:#0550ae }
+/* OperatorWord */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ow { color:#0550ae }
+/* OperatorReserved */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .or { color:#0550ae }
+/* Punctuation */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .p { color:#1f2328 }
+/* Comment */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .c { color:#57606a }
+/* CommentHashbang */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ch { color:#57606a }
+/* CommentMultiline */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .cm { color:#57606a }
+/* CommentSingle */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .c1 { color:#57606a }
+/* CommentSpecial */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .cs { color:#57606a }
+/* CommentPreproc */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .cp { color:#57606a }
+/* CommentPreprocFile */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .cpf { color:#57606a }
+/* GenericDeleted */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .gd { color:#82071e;background-color:#ffebe9 }
+/* GenericEmph */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .ge { color:#1f2328 }
+/* GenericInserted */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .gi { color:#116329;background-color:#dafbe1 }
+/* GenericOutput */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .go { color:#1f2328 }
+/* GenericUnderline */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .gl { text-decoration:underline }
+/* TextWhitespace */ :where(:root:not([data-theme="dark"]) .post-content) .chroma .w { color:#fff }
+
+/* Generated using: hugo gen chromastyles --style github-dark */
+
+/* Background */ :where(:root[data-theme="dark"] .post-content) .bg { color:#e6edf3;background-color:#0d1117; }
+/* PreWrapper */ :where(:root[data-theme="dark"] .post-content) .chroma { color:#e6edf3;background-color:#0d1117;-webkit-text-size-adjust:none; }
+/* Error */ :where(:root[data-theme="dark"] .post-content) .chroma .err { color:#f85149 }
+/* LineLink */ :where(:root[data-theme="dark"] .post-content) .chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
+/* LineTableTD */ :where(:root[data-theme="dark"] .post-content) .chroma .lntd { vertical-align:top;padding:0;margin:0;border:0; }
+/* LineTable */ :where(:root[data-theme="dark"] .post-content) .chroma .lntable { border-spacing:0;padding:0;margin:0;border:0; }
+/* LineHighlight */ :where(:root[data-theme="dark"] .post-content) .chroma .hl { background-color:#6e7681 }
+/* LineNumbersTable */ :where(:root[data-theme="dark"] .post-content) .chroma .lnt { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;color:#737679 }
+/* LineNumbers */ :where(:root[data-theme="dark"] .post-content) .chroma .ln { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#6e7681 }
+/* Line */ :where(:root[data-theme="dark"] .post-content) .chroma .line { display:flex; }
+/* Keyword */ :where(:root[data-theme="dark"] .post-content) .chroma .k { color:#ff7b72 }
+/* KeywordConstant */ :where(:root[data-theme="dark"] .post-content) .chroma .kc { color:#79c0ff }
+/* KeywordDeclaration */ :where(:root[data-theme="dark"] .post-content) .chroma .kd { color:#ff7b72 }
+/* KeywordNamespace */ :where(:root[data-theme="dark"] .post-content) .chroma .kn { color:#ff7b72 }
+/* KeywordPseudo */ :where(:root[data-theme="dark"] .post-content) .chroma .kp { color:#79c0ff }
+/* KeywordReserved */ :where(:root[data-theme="dark"] .post-content) .chroma .kr { color:#ff7b72 }
+/* KeywordType */ :where(:root[data-theme="dark"] .post-content) .chroma .kt { color:#ff7b72 }
+/* NameClass */ :where(:root[data-theme="dark"] .post-content) .chroma .nc { color:#f0883e;font-weight:bold }
+/* NameConstant */ :where(:root[data-theme="dark"] .post-content) .chroma .no { color:#79c0ff;font-weight:bold }
+/* NameDecorator */ :where(:root[data-theme="dark"] .post-content) .chroma .nd { color:#d2a8ff;font-weight:bold }
+/* NameEntity */ :where(:root[data-theme="dark"] .post-content) .chroma .ni { color:#ffa657 }
+/* NameException */ :where(:root[data-theme="dark"] .post-content) .chroma .ne { color:#f0883e;font-weight:bold }
+/* NameLabel */ :where(:root[data-theme="dark"] .post-content) .chroma .nl { color:#79c0ff;font-weight:bold }
+/* NameNamespace */ :where(:root[data-theme="dark"] .post-content) .chroma .nn { color:#ff7b72 }
+/* NameOther */ :where(:root[data-theme="dark"] .post-content) .chroma .nx { color:#e6edf3 }
+/* NameProperty */ :where(:root[data-theme="dark"] .post-content) .chroma .py { color:#79c0ff }
+/* NameTag */ :where(:root[data-theme="dark"] .post-content) .chroma .nt { color:#7ee787 }
+/* NameVariable */ :where(:root[data-theme="dark"] .post-content) .chroma .nv { color:#79c0ff }
+/* NameVariableClass */ :where(:root[data-theme="dark"] .post-content) .chroma .vc { color:#79c0ff }
+/* NameVariableGlobal */ :where(:root[data-theme="dark"] .post-content) .chroma .vg { color:#79c0ff }
+/* NameVariableInstance */ :where(:root[data-theme="dark"] .post-content) .chroma .vi { color:#79c0ff }
+/* NameVariableMagic */ :where(:root[data-theme="dark"] .post-content) .chroma .vm { color:#79c0ff }
+/* NameFunction */ :where(:root[data-theme="dark"] .post-content) .chroma .nf { color:#d2a8ff;font-weight:bold }
+/* NameFunctionMagic */ :where(:root[data-theme="dark"] .post-content) .chroma .fm { color:#d2a8ff;font-weight:bold }
+/* Literal */ :where(:root[data-theme="dark"] .post-content) .chroma .l { color:#a5d6ff }
+/* LiteralDate */ :where(:root[data-theme="dark"] .post-content) .chroma .ld { color:#79c0ff }
+/* LiteralString */ :where(:root[data-theme="dark"] .post-content) .chroma .s { color:#a5d6ff }
+/* LiteralStringAffix */ :where(:root[data-theme="dark"] .post-content) .chroma .sa { color:#79c0ff }
+/* LiteralStringBacktick */ :where(:root[data-theme="dark"] .post-content) .chroma .sb { color:#a5d6ff }
+/* LiteralStringChar */ :where(:root[data-theme="dark"] .post-content) .chroma .sc { color:#a5d6ff }
+/* LiteralStringDelimiter */ :where(:root[data-theme="dark"] .post-content) .chroma .dl { color:#79c0ff }
+/* LiteralStringDoc */ :where(:root[data-theme="dark"] .post-content) .chroma .sd { color:#a5d6ff }
+/* LiteralStringDouble */ :where(:root[data-theme="dark"] .post-content) .chroma .s2 { color:#a5d6ff }
+/* LiteralStringEscape */ :where(:root[data-theme="dark"] .post-content) .chroma .se { color:#79c0ff }
+/* LiteralStringHeredoc */ :where(:root[data-theme="dark"] .post-content) .chroma .sh { color:#79c0ff }
+/* LiteralStringInterpol */ :where(:root[data-theme="dark"] .post-content) .chroma .si { color:#a5d6ff }
+/* LiteralStringOther */ :where(:root[data-theme="dark"] .post-content) .chroma .sx { color:#a5d6ff }
+/* LiteralStringRegex */ :where(:root[data-theme="dark"] .post-content) .chroma .sr { color:#79c0ff }
+/* LiteralStringSingle */ :where(:root[data-theme="dark"] .post-content) .chroma .s1 { color:#a5d6ff }
+/* LiteralStringSymbol */ :where(:root[data-theme="dark"] .post-content) .chroma .ss { color:#a5d6ff }
+/* LiteralNumber */ :where(:root[data-theme="dark"] .post-content) .chroma .m { color:#a5d6ff }
+/* LiteralNumberBin */ :where(:root[data-theme="dark"] .post-content) .chroma .mb { color:#a5d6ff }
+/* LiteralNumberFloat */ :where(:root[data-theme="dark"] .post-content) .chroma .mf { color:#a5d6ff }
+/* LiteralNumberHex */ :where(:root[data-theme="dark"] .post-content) .chroma .mh { color:#a5d6ff }
+/* LiteralNumberInteger */ :where(:root[data-theme="dark"] .post-content) .chroma .mi { color:#a5d6ff }
+/* LiteralNumberIntegerLong */ :where(:root[data-theme="dark"] .post-content) .chroma .il { color:#a5d6ff }
+/* LiteralNumberOct */ :where(:root[data-theme="dark"] .post-content) .chroma .mo { color:#a5d6ff }
+/* Operator */ :where(:root[data-theme="dark"] .post-content) .chroma .o { color:#ff7b72;font-weight:bold }
+/* OperatorWord */ :where(:root[data-theme="dark"] .post-content) .chroma .ow { color:#ff7b72;font-weight:bold }
+/* OperatorReserved */ :where(:root[data-theme="dark"] .post-content) .chroma .or { color:#ff7b72;font-weight:bold }
+/* Comment */ :where(:root[data-theme="dark"] .post-content) .chroma .c { color:#8b949e;font-style:italic }
+/* CommentHashbang */ :where(:root[data-theme="dark"] .post-content) .chroma .ch { color:#8b949e;font-style:italic }
+/* CommentMultiline */ :where(:root[data-theme="dark"] .post-content) .chroma .cm { color:#8b949e;font-style:italic }
+/* CommentSingle */ :where(:root[data-theme="dark"] .post-content) .chroma .c1 { color:#8b949e;font-style:italic }
+/* CommentSpecial */ :where(:root[data-theme="dark"] .post-content) .chroma .cs { color:#8b949e;font-weight:bold;font-style:italic }
+/* CommentPreproc */ :where(:root[data-theme="dark"] .post-content) .chroma .cp { color:#8b949e;font-weight:bold;font-style:italic }
+/* CommentPreprocFile */ :where(:root[data-theme="dark"] .post-content) .chroma .cpf { color:#8b949e;font-weight:bold;font-style:italic }
+/* GenericDeleted */ :where(:root[data-theme="dark"] .post-content) .chroma .gd { color:#ffa198;background-color:#490202 }
+/* GenericEmph */ :where(:root[data-theme="dark"] .post-content) .chroma .ge { font-style:italic }
+/* GenericError */ :where(:root[data-theme="dark"] .post-content) .chroma .gr { color:#ffa198 }
+/* GenericHeading */ :where(:root[data-theme="dark"] .post-content) .chroma .gh { color:#79c0ff;font-weight:bold }
+/* GenericInserted */ :where(:root[data-theme="dark"] .post-content) .chroma .gi { color:#56d364;background-color:#0f5323 }
+/* GenericOutput */ :where(:root[data-theme="dark"] .post-content) .chroma .go { color:#8b949e }
+/* GenericPrompt */ :where(:root[data-theme="dark"] .post-content) .chroma .gp { color:#8b949e }
+/* GenericStrong */ :where(:root[data-theme="dark"] .post-content) .chroma .gs { font-weight:bold }
+/* GenericSubheading */ :where(:root[data-theme="dark"] .post-content) .chroma .gu { color:#79c0ff }
+/* GenericTraceback */ :where(:root[data-theme="dark"] .post-content) .chroma .gt { color:#ff7b72 }
+/* GenericUnderline */ :where(:root[data-theme="dark"] .post-content) .chroma .gl { text-decoration:underline }
+/* TextWhitespace */ :where(:root[data-theme="dark"] .post-content) .chroma .w { color:#6e7681 }

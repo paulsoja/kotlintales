@@ -4,6 +4,9 @@ title = "Kotlin Tales"
 theme = "PaperMod"
 enableRobotsTXT = true
 
+[markup.highlight]
+noClasses = false
+
 [outputs]
 home = ["HTML"]
 section = ["HTML"]
@@ -18,6 +21,7 @@ series = "series"
 [params]
 comments = true
 defaultTheme = "auto"
+ShowCodeCopyButtons = true
 mainSections = ["posts"]
 author = "Pavlo Soia"
 
