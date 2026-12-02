@@ -3,3 +3,6 @@ other = "Choose language"
 
 [article_coming_soon]
 other = "soon..."
+
+[article_series_part]
+other = "Part {{ .Number }} of"

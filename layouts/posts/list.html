@@ -28,10 +28,14 @@
         {{ end }}
     </div>
     {{ $tagLabels := .Params.tags }}
+    {{ $seriesPart := .Params.seriesPart }}
     {{ with .GetTerms "tags" }}
     <ul class="article-list-tags">
         {{ range $index, $term := . }}
-        <li><a href="{{ $term.RelPermalink }}">{{ index $tagLabels $index }}</a></li>
+        <li>
+            {{ if and $seriesPart (eq $index 0) }}<span>{{ i18n "article_series_part" (dict "Number" $seriesPart) }}</span>{{ end }}
+            <a href="{{ $term.RelPermalink }}">{{ index $tagLabels $index }}</a>
+        </li>
         {{ end }}
     </ul>
     {{ end }}

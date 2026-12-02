@@ -1,8 +1,9 @@
 ---
-title: "Domain Modeling: Making Illegal States Unrepresentable"
+title: "Making Illegal States Unrepresentable"
 date: 2026-12-02
 series: ["Domain Modeling in Kotlin"]
 tags: ["Domain Modeling"]
+seriesPart: 2
 ---
 
 *Part 2 of 6*

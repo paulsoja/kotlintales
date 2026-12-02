@@ -3,6 +3,7 @@ title: "Why Does a Mobile Application Need a Domain Layer?"
 date: 2026-12-01
 series: ["Domain Modeling in Kotlin"]
 tags: ["Domain Modeling"]
+seriesPart: 1
 ---
 
 *Part 1 of 6*

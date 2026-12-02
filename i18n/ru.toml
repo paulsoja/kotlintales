@@ -3,3 +3,6 @@ other = "Выбрать язык"
 
 [article_coming_soon]
 other = "скоро..."
+
+[article_series_part]
+other = "Часть {{ .Number }} серии"
