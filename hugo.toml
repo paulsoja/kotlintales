@@ -16,6 +16,7 @@ category = "categories"
 series = "series"
 
 [params]
+comments = true
 defaultTheme = "auto"
 mainSections = ["posts"]
 author = "Pavlo Soia"

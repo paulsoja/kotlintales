@@ -1,0 +1,58 @@
+{{ with .Params.commentsId }}
+<script src="https://giscus.app/client.js"
+        data-repo="paulsoja/kotlintales"
+        data-repo-id="R_kgDOQmdZxw"
+        data-category="Blog Comments"
+        data-category-id="DIC_kwDOQmdZx84DMfAM"
+        data-mapping="specific"
+        data-term="{{ . }}"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="{{ $.Site.Language.Lang }}"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+<script>
+    (() => {
+        const getTheme = () =>
+            document.documentElement.dataset.theme === 'dark'
+                ? 'dark'
+                : 'light';
+
+        const updateTheme = () => {
+            const iframe = document.querySelector('iframe.giscus-frame');
+
+            iframe?.contentWindow?.postMessage(
+                {
+                    giscus: {
+                        setConfig: {
+                            theme: getTheme()
+                        }
+                    }
+                },
+                'https://giscus.app'
+            );
+        };
+
+        const observer = new MutationObserver(updateTheme);
+
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-theme']
+        });
+
+        window.addEventListener('message', (event) => {
+            if (
+                event.origin === 'https://giscus.app' &&
+                event.data?.giscus?.resizeHeight
+            ) {
+                updateTheme();
+            }
+        }, { once: false });
+    })();
+</script>
+{{ end }}
