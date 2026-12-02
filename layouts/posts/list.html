@@ -12,13 +12,6 @@
 {{ $url := .RelPermalink }}
 <article class="article-list-entry{{ if not $url }} article-list-entry-upcoming{{ end }}">
     <h2>{{ if $url }}<a href="{{ $url }}">{{ .Title }}</a>{{ else }}{{ .Title }}{{ end }}</h2>
-    {{ with .GetTerms "tags" }}
-    <ul class="article-list-tags">
-        {{ range . }}
-        <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
-        {{ end }}
-    </ul>
-    {{ end }}
     <div class="article-list-meta">
         {{ if $url }}
         {{ $date := .PublishDate }}
@@ -34,6 +27,14 @@
         <span>{{ i18n "article_coming_soon" }}</span>
         {{ end }}
     </div>
+    {{ $tagLabels := .Params.tags }}
+    {{ with .GetTerms "tags" }}
+    <ul class="article-list-tags">
+        {{ range $index, $term := . }}
+        <li><a href="{{ $term.RelPermalink }}">{{ index $tagLabels $index }}</a></li>
+        {{ end }}
+    </ul>
+    {{ end }}
 </article>
 {{ end }}
 

@@ -2,7 +2,10 @@
 title: "Why Does a Mobile Application Need a Domain Layer?"
 date: 2026-12-01
 series: ["Domain Modeling in Kotlin"]
+tags: ["Domain Modeling"]
 ---
+
+*Part 1 of 6*
 
 By now, most Android developers are familiar with Clean Architecture and the idea of separating an application into layers. Over the past several years, almost every project I have worked on has followed this approach.
 
