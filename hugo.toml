@@ -24,6 +24,14 @@ defaultTheme = "auto"
 ShowCodeCopyButtons = true
 mainSections = ["posts"]
 author = "Pavlo Soia"
+images = ["/images/kotlin-tales-social.png"]
+
+[params.label]
+icon = "/images/kotlin-tales-logo.svg"
+iconHeight = 28
+
+[params.assets]
+favicon = "/images/kotlin-tales-logo.svg"
 
 [languages.en]
 locale = "en-US"
