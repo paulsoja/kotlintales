@@ -35,6 +35,9 @@
 }
 
 .language-picker {
+    min-height: 0;
+    border: 1px solid var(--border);
+    border-radius: 999px;
     display: inline-flex;
     margin: auto 4px;
     padding: 2px;
