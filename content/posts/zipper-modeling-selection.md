@@ -4,10 +4,9 @@ date: 2027-01-01
 draft: false
 commentsId: "practical-kotlin-patterns-01"
 series: ["Practical Kotlin Patterns"]
+tags: ["Practical Kotlin Patterns"]
 seriesPart: 1
 ---
-
-*Practical Kotlin Patterns · Part 1*
 
 A user opens Favorites. A second later, the screen refreshes and they’re looking at Offers. They haven’t tapped anything. The app hasn’t crashed. The logs look fine.
 
